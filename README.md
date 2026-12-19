@@ -21,7 +21,7 @@ El proyecto es un currículum web interactivo de alto impacto visual y rendimien
 ### 2. Optimización para Motores de Reclutamiento & Bots de IA (Machine/ATS Ready)
 - **Schema.org (JSON-LD):** Metadatos estructurados para `Person` y `ProfilePage` (`knowsAbout`, `jobTitle`, `worksFor`, `sameAs`) para indexación precisa en LinkedIn Recruiter, Google for Jobs y sistemas ATS.
 - **Open Graph & Twitter Cards:** Tarjetas de previsualización enriquecida al compartir el enlace en LinkedIn, WhatsApp, Slack o Twitter.
-- **Favicon Vectorial SVG Nativo:** Embebido vía Data URI con el monograma APB en alta definición.
+- **Favicon propio:** monograma APB en `img-cv/favicon.svg`, con respaldo PNG e icono para iPhone/iPad.
 
 ### 3. Sección "Architecture Spotlight"
 - Desglose del caso de éxito técnico: **Migración del Hub de Pagos Digitales (MetLife Chile / Imagemaker)**, detallando arquitectura hexagonal en Spring Boot 3, Azure Kubernetes Service (AKS), Azure APIM, observabilidad con Elasticsearch y pasarelas de pago (Transbank / TOKU).
