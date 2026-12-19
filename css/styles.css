@@ -47,6 +47,7 @@ p, h1, h2, h3, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+main:focus { outline: none; }
 .contact :focus-visible { outline-color: var(--ink); }
 
 h1, h2, h3 { font-family: var(--display); text-wrap: balance; }
