@@ -9,7 +9,7 @@ Sitio web en producción: [aperezbreton.com](https://aperezbreton.com)
 
 ## 🚀 Características y Arquitectura del Sitio
 
-El proyecto es un currículum web interactivo de alto impacto visual y rendimiento extremo, construido bajo los estándares y tendencias de diseño 2025/2026 (inspiración Apple / Linear, Dark Mode, Bento Grid y Glassmorphism):
+El proyecto es un currículum web interactivo de alto impacto visual y rendimiento extremo, con un diseño claro y editorial: tipografía protagonista, bloques de color a todo el ancho y animaciones ligadas al scroll en CSS nativo. La paleta (azul, celeste y coral) parte de la foto de perfil:
 
 ### 1. Experiencia de Usuario & Reclutadores (Human UX)
 - **Descarga de CV en PDF integrada:** Botón 1-click en el navbar y hero que activa la ventana de impresión/exportación con un formato ejecutivo A4 adaptado.
@@ -31,9 +31,10 @@ El proyecto es un currículum web interactivo de alto impacto visual y rendimien
 ## 🛠️ Stack Técnico del Proyecto
 
 - **HTML5 Semántico & Accesible** (cumplimiento WCAG y navegación por teclado).
-- **CSS Moderno:** Variables CSS nativas, glassmorphism (`backdrop-filter`), animaciones fluidas con aceleración por GPU.
-- **Tailwind CSS:** Utilidades de layout y espaciado ágil.
-- **JavaScript Vanilla (ES6+):** Cero dependencias pesadas; utiliza `IntersectionObserver` y `navigator.clipboard`.
+- **CSS nativo (`css/styles.css`):** variables, grid, container queries y animaciones `animation-timeline: view()`, con respaldo estático y respeto a `prefers-reduced-motion`. Sin frameworks.
+- **Tipografías:** Funnel Display (titulares) e Instrument Sans (texto), vía Google Fonts.
+- **JavaScript Vanilla (`js/main.js`):** Cero dependencias; menú móvil, carrusel y copia de correo con `navigator.clipboard`.
+- **Foto de perfil:** `cv-foto-v2.jpeg` es el original (y la imagen Open Graph); `-web` y `-avatar` son versiones livianas para la página.
 
 ---
 
